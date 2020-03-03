@@ -7,3 +7,6 @@ This is the wiki for the game configuration module.
 * The player will start with a certain amount of credit. Credit can be used to buy accessories/options.
 
 # Individual Modules
+
+## Tomasz
+Allow the user to select screen size, brightness, and max FPS.
