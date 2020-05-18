@@ -23,3 +23,6 @@ Action FPS
 
 ## Tomasz
 Allow the user to select screen size, brightness, and max FPS.
+
+## BrianR
+Allow the user to select the game resolution 720p, 1080p, 1440p or 2160p.
