@@ -1,1 +1,0 @@
-Added ggameplay options such as : FOV , Input type , Difficulty and sensitivity.
